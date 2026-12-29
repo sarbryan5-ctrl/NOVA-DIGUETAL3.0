@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NOVA DIGITAL - Diseño web, publicidad y tecnología.">
+   <title>NOVA DIGITAL | Tu éxito, nuestra misión</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="#inicio" class="logo">
+    <span class="logo-symbol">N</span>
+    <span>NOVA <small>DIGITAL</small></span>
+  </a>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#catalogo">Catálogo</a>
+    <a href="#proyectos">Proyectos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <a href="#contacto" class="whatsapp-top">WhatsApp ↗</a>
+</header>
+
+<main>
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <span class="tag">TECNOLOGÍA · INNOVACIÓN · DISEÑO</span>
+      <h1>Impulsamos tus ideas al <span>mundo digital</span></h1>
+      <p>Diseñamos páginas web, publicidad y soluciones digitales para hacer crecer tu negocio.</p>
+
+      <div class="hero-buttons">
+        <a href="#catalogo" class="btn">🚀 Ver catálogo</a>
+        <a href="#servicios" class="btn-outline">Conocer más →</a>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <div class="orbit orbit-one"></div>
+      <div class="orbit orbit-two"></div>
+      <div class="laptop">
+        <div class="laptop-screen">
+          <span class="big-n">N</span>
+          <h2>NOVA</h2>
+          <span class="digital">DIGITAL</span>
+        </div>
+        <div class="laptop-base"></div>
+      </div>
+      <p class="mission">Tu éxito,<br>nuestra misión.</p>
+    </div>
+  </section>
+
+  <section class="services section" id="servicios">
+    <div class="section-intro">
+      <span class="tag">LO QUE HACEMOS</span>
+      <h2>Nuestros <span>servicios</span></h2>
+      <p>Soluciones digitales para personas y negocios.</p>
+    </div>
+
+    <div class="service-grid">
+      <article class="service-card">
+        <span class="service-icon">◎</span>
+        <h3>Diseño Web</h3>
+        <p>Páginas modernas y adaptables.</p>
+      </article>
+
+      <article class="service-card">
+        <span class="service-icon">✦</span>
+        <h3>Diseño Gráfico</h3>
+        <p>Publicidad y contenido creativo.</p>
+      </article>
+
+      <article class="service-card">
+        <span class="service-icon">▶</span>
+        <h3>Edición de Video</h3>
+        <p>Videos que conectan.</p>
+      </article>
+
+      <article class="service-card">
+        <span class="service-icon">▤</span>
+        <h3>Documentos</h3>
+        <p>Presentaciones y archivos digitales.</p>
+      </article>
+
+      <article class="service-card">
+        <span class="service-icon">♧</span>
+        <h3>Soporte Técnico</h3>
+        <p>Ayuda y asesoría personalizada.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="catalog section" id="catalogo">
+    <div class="section-heading">
+      <span class="tag">NUESTRO CATÁLOGO</span>
+      <h2>Servicios y <span>precios</span></h2>
+      <p>Precios iniciales orientativos en córdobas.</p>
+    </div>
+
+    <div class="product-grid">
+
+      <article class="product-card">
+        <div class="product-image website">💻</div>
+        <div class="product-info">
+          <h3>Página Web Básica</h3>
+          <strong>C$800</strong>
+          <p>Tu sitio web profesional.</p>
+          <button onclick="pedirServicio('Página Web Básica')">Solicitar</button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <span class="popular">★ POPULAR</span>
+        <div class="product-image advertising">📢</div>
+        <div class="product-info">
+          <h3>Diseño Publicitario</h3>
+          <strong>C$75</strong>
+          <p>Anuncios que destacan.</p>
+          <button onclick="pedirServicio('Diseño Publicitario')">Solicitar</button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image logo-design">✦</div>
+        <div class="product-info">
+          <h3>Logotipo Básico</h3>
+          <strong>C$200</strong>
+          <p>Tu marca, tu identidad.</p>
+          <button onclick="pedirServicio('Logotipo Básico')">Solicitar</button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image video">🎬</div>
+        <div class="product-info">
+          <h3>Edición de Video</h3>
+          <strong>C$150</strong>
+          <p>Videos de calidad.</p>
+          <button onclick="pedirServicio('Edición de Video')">Solicitar</button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image documents">📊</div>
+        <div class="product-info">
+          <h3>Presentaciones</h3>
+          <strong>C$100</strong>
+          <p>Presentaciones impactantes.</p>
+          <button onclick="pedirServicio('Presentaciones')">Solicitar</button>
+        </div>
+      </article>
+
+      <article class="product-card">
+        <div class="product-image package">🎁</div>
+        <div class="product-info">
+          <h3>Paquete Emprendedor</h3>
+          <strong>C$1,000</strong>
+          <p>Todo lo que necesitas para comenzar.</p>
+          <button onclick="pedirServicio('Paquete Emprendedor')">Solicitar</button>
+        </div>
+      </article>
+
+    </div>
+    <p class="price-note">Precios orientativos sujetos a las características y alcance de cada proyecto.</p>
+  </section>
+
+  <section class="portfolio section" id="proyectos">
+    <div class="section-heading">
+      <span class="tag">NUESTRO TRABAJO</span>
+      <h2>Proyectos <span>destacados</span></h2>
+      <p>Ejemplos visuales de lo que podemos crear.</p>
+    </div>
+
+    <div class="portfolio-grid">
+      <article class="portfolio-item shop">
+        <span>🛍️</span>
+        <h3>TIENDA DIGITAL</h3>
+        <p>Diseño para comercio</p>
+      </article>
+
+      <article class="portfolio-item barber">
+        <span>♛</span>
+        <h3>BARBER SHOP</h3>
+        <p>Identidad de marca</p>
+      </article>
+
+      <article class="portfolio-item food">
+        <span>🍔</span>
+        <h3>FOOD DESIGN</h3>
+        <p>Publicidad gastronómica</p>
+      </article>
+
+      <article class="portfolio-item motivation">
+        <span>✦</span>
+        <h3>SUEÑA · CREA · LOGRA</h3>
+        <p>Diseño promocional</p>
+      </article>
+    </div>
+    <p class="price-note">Los proyectos mostrados son ejemplos ilustrativos, no trabajos de clientes reales.</p>
+  </section>
+
+  <section class="about section">
+    <div>
+      <span class="tag">SOBRE NOSOTROS</span>
+      <h2>Creatividad que transforma ideas</h2>
+      <p>En NOVA DIGITAL ayudamos a pequeños negocios y emprendedores a presentar sus ideas de una manera moderna y profesional.</p>
+    </div>
+    <div class="about-logo">N<span>.</span><small>NOVA DIGITAL</small></div>
+  </section>
+
+  <section class="contact" id="contacto">
+    <span class="tag">HABLEMOS</span>
+    <h2>¿Tienes un proyecto?</h2>
+    <p>Escríbenos y conversemos sobre lo que necesitas.</p>
+    <button class="contact-button" onclick="pedirServicio('Información general')">
+      ☎ Contactar por WhatsApp →
+    </button>
+  </section>
+</main>
+
+<footer>
+  <a href="#inicio" class="logo">NOVA <small>DIGITAL</small></a>
+  <p>Tecnología · Innovación · Diseño digital</p>
+  <p>© <span id="year"></span> NOVA DIGITAL. Todos los derechos reservados.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
